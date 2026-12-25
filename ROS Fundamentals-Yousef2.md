@@ -216,7 +216,7 @@ Services : /set\_goal \- /plan\_path \- /trigger\_estop \- /calibrate\_sensors
 * `estop_node`: Subscribes to `/battery_state` — Publishes `/estop_state` (provides `/trigger_estop`)
 
 4- Draw the complete system communication diagram:   
-![Homework2][Homework2.png]  
+![Homework2](https://github.com/313yousef/ROS-fundamentals/blob/457626b4d18b179b7e0bac10095410ab1e72b9aa/Homework2.png)  
 5 \- Explain where reliable delivery is important and where low-latency communication is more important.
 
  
