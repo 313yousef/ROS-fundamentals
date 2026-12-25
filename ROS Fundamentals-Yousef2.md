@@ -98,7 +98,7 @@ Q8. A LiDAR sensor generates 20 scans every second. Three different nodes need t
 * Mapping node.  
 * Obstacle detection node.
 
-![Homework][Homework.png]
+![Homework](https://github.com/313yousef/ROS-fundamentals/blob/dd8b196af724d04b1f001eabe28a0cfe755a924f/Homework.png)
 
 Draw a ROS communication diagram showing the nodes, topics and direction of data flow.
 
